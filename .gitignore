@@ -11,6 +11,7 @@ compile_commands.json
 
 # Agent / editor / OS state (not part of the project)
 .serena/
+.dsh/
 .dsh-*/
 *.swp
 *~
